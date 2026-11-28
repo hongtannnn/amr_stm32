@@ -5881,7 +5881,7 @@
 		(at 192.25 79.75)
 		(descr "Ultra-small-sized Tactile Switch with High Contact Reliability, Top-actuated Model, without Ground Terminal, without Boss")
 		(tags "Tactile Switch")
-		(property "Reference" "SW2"
+		(property "Reference" "BOOT"
 			(at 0 2.5 0)
 			(layer "F.SilkS")
 			(uuid "2abb9b09-db1a-4875-806d-061f17fb7b4a")
@@ -16084,7 +16084,7 @@
 		(at 192.25 76)
 		(descr "Ultra-small-sized Tactile Switch with High Contact Reliability, Top-actuated Model, without Ground Terminal, without Boss")
 		(tags "Tactile Switch")
-		(property "Reference" "SW1"
+		(property "Reference" "RESET"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "4f19a655-6cd3-4954-a0e7-628c306398f8")

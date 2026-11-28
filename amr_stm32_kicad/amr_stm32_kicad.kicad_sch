@@ -20484,7 +20484,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "62bdf6ff-10de-4971-91c2-628abf8734c7")
 		(property "Reference" "Y2"
 			(at 288.29 200.6599 90)
@@ -20497,8 +20496,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "8MHz"
-			(at 288.29 203.1999 90)
+		(property "Value" "24MHz"
+			(at 305.562 200.406 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

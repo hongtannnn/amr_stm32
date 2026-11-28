@@ -6,11 +6,10 @@
 
 A low-level controller board and hardware system designed as the foundation for an Autonomous Mobile Robot (AMR). The project focuses on real-time task processing, sensor communication, and motor control in preparation for future integration with ROS 2, SLAM algorithms, and autonomous navigation.
 
-<p align="center">
-  <img src="amr_v1_robot.jpg" alt="AMR v1.0 - Real Robot" width="450"/>
-  <br/>
-  <em>AMR v1.0: the assembled robot with a 2D LiDAR on top, a differential-drive base and a rear caster wheel.</em>
-</p>
+| 3D Mechanical Design (Fusion 360) | Real Robot (AMR v1.0) |
+| :---: | :---: |
+| <img src="amr_fusion.jpg" alt="AMR 3D mechanical design in Fusion 360" width="400"/> | <img src="amr_v1_robot.jpg" alt="AMR v1.0 - Real Robot" width="400"/> |
+| *Multi-layer cylindrical chassis designed in Autodesk Fusion 360, housing the Raspberry Pi and controller board, with the 2D LiDAR mounted on the top plate.* | *The assembled robot with a 2D LiDAR on top, a differential-drive base and a rear caster wheel.* |
 
 ## 📸 Board Preview
 
@@ -39,10 +38,10 @@ A low-level controller board and hardware system designed as the foundation for 
 
 ## 🎯 Future Roadmap
 
-- [ ] Complete basic Firmware: Read encoders, control DC/BLDC motors via PID.
-- [ ] Establish stable UART/I2C communication protocols between the STM32 and embedded computers (Raspberry Pi/Mini PC).
-- [ ] Integrate the microcontroller package into the **ROS 2** network (using micro-ROS or rosserial).
-- [ ] Deploy LiDAR and IMU sensors for mapping (SLAM) and navigation.
+- [x] Complete basic Firmware: Read encoders, control DC motors via PID (FreeRTOS, 200 Hz control loop).
+- [x] Establish a stable UART communication protocol between the STM32 and the Raspberry Pi (binary packets with checksum).
+- [x] Integrate the microcontroller into the **ROS 2** network through a custom serial bridge node (`/cmd_vel` ↔ `/odom`).
+- [x] Deploy LiDAR and IMU sensors for mapping (SLAM) and navigation.
 
 ---
 **Author:** Truong Hong Tan (@hongtannnn)  
