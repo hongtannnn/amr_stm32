@@ -18,6 +18,13 @@ A low-level controller board and hardware system designed as the foundation for 
 | <img src="amr_stm32f405rgt6_pcb.jpg" alt="AMR STM32 3D Render" width="300"/> | <img src="amr_v1.jpg" alt="AMR STM32 Bare PCB" width="300"/> | <img src="amr_board.jpg" alt="AMR STM32 Real Board" width="300"/> |
 | *Completed PCB design featuring peripheral connectors, power supply block, and central microcontroller.* | *Newly fabricated AMR v1.0 bare board, showing silkscreen details and routing before component assembly.* | *Actual assembled PCB (AMR v1.0) with all components soldered and ready for testing.* |
 
+## 🔌 AMR Board & Raspberry Pi Connection
+
+| AMR Controller Board & Raspberry Pi 4 |
+| :---: |
+| <img src="connect_pi.jpg" alt="AMR controller board connected to Raspberry Pi 4 Model B" width="520"/> |
+| *Hardware integration test: the AMR v1.0 board powered via XT60 supplies regulated 5V power over USB to the Raspberry Pi 4 Model B.* |
+
 ## 🗺️ SLAM & Autonomous Navigation
 
 | SLAM Mapping | Autonomous Navigation |
